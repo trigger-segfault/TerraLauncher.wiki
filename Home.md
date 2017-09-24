@@ -1,6 +1,6 @@
 # **Welcome to the Terra Launcher Wiki!** ![AppIcon](https://i.imgur.com/x4eChND.png)
 
-![Window Preview](https://i.imgur.com/HWS7S0H.png)
+![Window Preview](https://i.imgur.com/pdEhK5S.png)
 
 A Terraria-styled hub for everything Terraria-related stored on your computer. Keep track of different game versions, servers, and tools. You can even customize game save directories. Basically it's just a glorified file browser.
 
