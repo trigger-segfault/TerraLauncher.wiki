@@ -8,6 +8,6 @@ Below are all the resources used to create Terra Launcher.
 
 ### Libraries Used
 
-* [Icon extraction thanks to [Abdallah Gomah](https://www.codeproject.com/Articles/32617/Extracting-Icons-from-EXE-DLL-and-Icon-Manipulatio).
+* Icon extraction thanks to [Abdallah Gomah](https://www.codeproject.com/Articles/32617/Extracting-Icons-from-EXE-DLL-and-Icon-Manipulatio).
 * Tree View drop and drop thanks to [Irfan alam](https://www.codeproject.com/Articles/55168/Drag-and-Drop-Feature-in-WPF-TreeView-Control).
 * [Extended WPF Toolkit](https://github.com/xceedsoftware/wpftoolkit) used for numeric spinner controls.
