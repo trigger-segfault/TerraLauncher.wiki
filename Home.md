@@ -4,7 +4,7 @@
 
 A Terraria-styled hub for everything Terraria-related stored on your computer. Keep track of different game versions, servers, and tools. You can even customize game save directories. Basically it's just a glorified file browser.
 
-### [![Get Terra Launcher](https://i.imgur.com/8nZihFe.png)](https://github.com/trigger-death/TerraLauncher/releases/tag/1.0.0.0)
+### [![Get Terra Launcher](https://i.imgur.com/8nZihFe.png)](https://github.com/trigger-death/TerraLauncher/releases/tag/1.0.0.1)
 
 ***
 
